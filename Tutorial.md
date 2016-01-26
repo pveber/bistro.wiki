@@ -22,4 +22,32 @@ let c = a
 ```
 the variable `c` has value `1`.
 
+## Getting started with the OCaml interpreter
 
+While OCaml programs can be compiled into executables, it is also very convenient to enter programs interactively using an *interpreter* (similar to what exists for python or R). The OCaml language has a very nice interpreter called [`utop`](https://github.com/diml/utop) than can easily installed using `opam`. In a shell just type:
+```sh
+opam install utop
+```
+and then you can call `utop` on the command line. An interpreter like `utop` reads expressions or definitions, evaluates them and prints the result. Expressions or definitions sent to `utop` should be ended with `;;` (this is not needed in OCaml programs). For instance, let's enter a simple sentence `let a = 1;;`. `utop` answers as follows:
+```ocaml
+        OCaml version 4.02.3
+
+# let a = 1;;
+val a : int = 1
+```
+The interpreter answers that we just defined a variable named `a`, of type `int` (the basic type for integers` and equal to `1`. Let's enter other definitions to meet new basic data types, like strings:
+```ocaml
+# let s = "bistro";;
+val s : string = "bistro"
+```
+booleans:
+```ocaml
+# let b = true;;
+val b : bool = true
+```
+or floating-point numbers:
+```ocaml
+# let x = 3.14159;;
+val x : float = 3.14159
+```
+To quit the interpreter, just press `Ctrl+D`

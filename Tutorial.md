@@ -22,7 +22,7 @@ let c = a
 ```
 the variable `c` has value `1`.
 
-## Getting started with the OCaml interpreter
+### Getting started with the OCaml interpreter
 
 While OCaml programs can be compiled into executables, it is also very convenient to enter programs interactively using an *interpreter* (similar to what exists for python or R). The OCaml language has a very nice interpreter called [`utop`](https://github.com/diml/utop) than can easily installed using `opam`. In a shell just type:
 ```sh
@@ -51,3 +51,22 @@ or floating-point numbers:
 val x : float = 3.14159
 ```
 To quit the interpreter, just press `Ctrl+D`
+
+### Functions
+
+In OCaml, functions can be defined with the `fun` keyword. For instance, the expression `fun x -> x + 1` denotes the function that given some integer returns the next integer. We can of course give the function a name like for any other value:
+```ocaml
+# let f = fun x -> x + 1;;
+val f : int -> int = <fun>
+```
+Note that the interpreter "guessed" the type of `f`, as a function that takes an integer and returns an integer. This function can then be called using the following syntax:
+```ocaml
+# f 41;;
+- : int = 42
+```
+In OCaml, the arguments of a function are just separated by spaces. In general we use a simpler (but equivalent) notation to define functions:
+```ocaml
+# let f x = x + 1;;
+val f : int -> int = <fun>
+```
+

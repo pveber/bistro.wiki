@@ -3,6 +3,6 @@
 ### [Getting started](../Getting-started)
 Want to have a try? This is how to install `bistro` on your system
 
-### A primer on OCaml
-Very little knowledge on OCaml is necessary to use the library, and we provide a short primer to get the basics. Of course, if you know more OCaml, you'll be able to create even more powerful applications with `bistro` like customizable pipelines or web/graphical interfaces to your pipelines.
+### [A primer on OCaml](../A-primer-on-OCaml)
+Very little knowledge of OCaml is necessary to use the library, and we provide a short primer to get the basics. Of course, if you know more OCaml, you'll be able to create even more powerful applications with `bistro` like customizable pipelines or web/graphical interfaces to your pipelines.
 
